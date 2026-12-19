@@ -3,8 +3,8 @@
 # fills in the version and the checksum of the disk image (scripts/homebrew-cask.sh) and pushes it to
 # the tap. Change the template there, not the copy in the tap.
 cask "macexplorer" do
-  version "1.0.2"
-  sha256 "a1f58f43e23b4b8ca35e025f2d5edbfaf78d9f011457164823ab9af7969fddfa"
+  version "1.0.3"
+  sha256 "2cba0277311122111ff8b871257a81e958d604dd9219cc1440bb46d0d991709a"
 
   url "https://github.com/drlocke/MacExplorer/releases/download/v#{version}/MacExplorer-#{version}.dmg"
   name "MacExplorer"
